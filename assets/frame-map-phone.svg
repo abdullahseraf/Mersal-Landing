@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="360" height="480" viewBox="0 0 360 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame" clip-path="url(#clip0_0_27)">
+<path id="Vector" d="M360 0H0V480H360V0Z" fill="#0F1A2E"/>
+<path id="Vector_2" d="M-20 120L380 60M-20 260L380 200M-20 380L380 330M60 -20L110 500M190 -20L230 500M300 -20L330 500" stroke-width="10" stroke="white" stroke-opacity="0.07"/>
+<path id="Vector_3" d="M60 340C60 240 160 260 200 200C230 150 280 140 300 100" stroke-width="5" stroke-linecap="round" stroke="#C6F63B"/>
+</g>
+<defs>
+<clipPath id="clip0_0_27">
+<rect width="360" height="480" fill="white"/>
+</clipPath>
+</defs>
+</svg>
