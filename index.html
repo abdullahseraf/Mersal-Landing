@@ -16,6 +16,7 @@
     rel="stylesheet"
   />
   <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="video-showcase.css" />
 </head>
 <body>
   <div class="page" data-node-id="542:34" data-name="MERSAL — Landing Page v8 / Refined">
@@ -253,6 +254,25 @@
           </div>
           <p class="hero-city" dir="auto" data-node-id="542:140">متوفر الآن في دمشق</p>
         </div>
+      </div>
+    </section>
+
+    <!-- Full-bleed video -->
+    <section id="watch" class="vs" aria-label="فيديو مرسال">
+      <img class="vs-poster" src="assets/video/mersal-poster.jpg" width="1600" height="900" alt="" loading="lazy" decoding="async" />
+      <video class="vs-video" muted loop playsinline preload="none" poster="assets/video/mersal-poster.jpg" aria-label="فيديو تعريفي عن مرسال"></video>
+      <div class="vs-progress" aria-hidden="true"><i></i></div>
+      <div class="vs-actions">
+        <button type="button" class="vs-pill" data-vs-sound>
+          <span class="vs-pill-icon" aria-hidden="true">
+            <svg class="vs-i-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4V5z" fill="currentColor"/><path d="m16 9 5 6M21 9l-5 6"/></svg>
+            <svg class="vs-i-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4V5z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+          </span>
+          <span class="vs-pill-text">شغّل الصوت</span>
+        </button>
+        <button type="button" class="vs-round" data-vs-fs aria-label="ملء الشاشة">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+        </button>
       </div>
     </section>
 
@@ -632,5 +652,6 @@
       }
     })();
   </script>
+  <script src="video-showcase.js" defer></script>
 </body>
 </html>
